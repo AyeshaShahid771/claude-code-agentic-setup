@@ -13,9 +13,9 @@ Measured with `claude -p "/context"` on Claude Code 2.1.318, Windows, model `cla
 | MCP tools | 28.8k | 0.7k | 0 |
 | MCP server instructions | 0.9k | 0.9k | 0 |
 | Custom agents | 3.7k | 3.7k | 0 |
-| Memory files (`CLAUDE.md`) | 1.0k | 1.0k | 1.0k |
+| Memory files (`CLAUDE.md`) | 1.1k | 1.1k | 1.1k |
 | Skills (descriptions only) | 10.0k | 10.0k | 2.3k |
-| **Active total** | **70.8k** | **24.6k** | **19.3k** |
+| **Active total** | **70.9k** | **24.7k** | **19.4k** |
 
 | Setup | Command |
 |---|---|
@@ -59,7 +59,7 @@ claude
 
 Claude Code asks you to trust the folder before project hooks run. Read the two scripts first: hooks execute on your machine.
 
-To use it in your own project, copy `CLAUDE.md`, `.claude/`, `docs/rules/` and `scripts/` across, then replace the example stack, paths and invariants. Merge `settings.json` if you already have one.
+To use it in your own project, copy `CLAUDE.md`, `.claude/`, `docs/rules/` and `scripts/` across, then replace the example stack, paths and invariants. Replace `MyGame` with your project name in `CLAUDE.md` and `docs/rules/testing.md`, and set `UE_ROOT` to your Unreal Engine folder. Merge `settings.json` if you already have one.
 
 ## How the hooks work
 
@@ -109,7 +109,7 @@ The sample log is hand-written to resemble UBT output. On a real three-test pyte
 - The guard is a context-hygiene guardrail, **not a security boundary**. Indirect shell commands can get around it. Use [permission deny rules](https://code.claude.com/docs/en/permissions) for files that must never be read.
 - Build detection is pattern-based. Add your own tools to `BUILD_PROGRAMS` and `BUILD_COMMAND`.
 - Avoid a broad allow rule for `filter_build_logs.py --run`: it can run any command.
-- Parsers were tested on sample logs and real pytest output, not on a live Unreal build.
+- Parsers were tested on sample logs and real pytest output, not on a live Unreal build. The Unreal build and automation test commands have not been run against a real project.
 
 ## References
 
