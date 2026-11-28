@@ -116,3 +116,7 @@ The sample log is hand-written to resemble UBT output. On a real three-test pyte
 - [Hooks](https://code.claude.com/docs/en/hooks)
 - [Skills](https://code.claude.com/docs/en/skills)
 - [Memory](https://code.claude.com/docs/en/memory)
+
+## License
+
+[MIT](LICENSE)
