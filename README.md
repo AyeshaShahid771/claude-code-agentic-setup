@@ -51,7 +51,7 @@ tests/                                      unit tests and a sample UBT log
 Requirements: Claude Code, Git, and Python 3.9 or newer available as `python`. On Windows, Git for Windows is recommended (hooks run in Git Bash). If your system only has `python3`, change `python` in `.claude/settings.json`, `CLAUDE.md` and the skill.
 
 ```bash
-git clone https://github.com/<you>/claude-code-agentic-setup.git
+git clone https://github.com/AyeshaShahid771/claude-code-agentic-setup.git
 cd claude-code-agentic-setup
 python -m unittest discover -s tests -v
 claude
