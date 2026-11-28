@@ -33,6 +33,16 @@ What this shows:
 
 Rows are rounded as reported, so columns may differ from the total by 0.1k.
 
+### Leanest measured setup: core tools only
+
+Starting at **10.7k active tokens** (from 70.9k in setup A): system prompt 4.4k, system tools 2.9k, memory 1.1k, skills 2.3k.
+
+```bash
+claude -p "/context" --strict-mcp-config --setting-sources project,local   --model "claude-fable-5-1[1m]" --tools Read,Edit,Write,Bash,Grep,Glob,Skill
+```
+
+This is a trade-off, not a free saving: it loads **no MCP servers** (deferred or otherwise), no user-level plugins and only the listed built-in tools.
+
 ## What is inside
 
 ```
