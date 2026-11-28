@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+node_modules/
+dist/
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+.env
+.env.*
+.claude/settings.local.json
+CLAUDE.local.md

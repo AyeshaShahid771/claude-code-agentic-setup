@@ -1,0 +1,19 @@
+Using bundled DotNet SDK
+Log file: C:\Users\dev\AppData\Local\UnrealBuildTool\Log.txt
+Building MyGameEditor...
+Determining max actions to execute in parallel
+------ Building 6 action(s) started ------
+[1/6] Compile [x64] PCH.MyGame.cpp
+[2/6] Compile [x64] Weapon.cpp
+C:\Proj\Source\MyGame\Weapon.cpp(42,5): error C2065: 'Ammo': undeclared identifier
+C:\Proj\Source\MyGame\Weapon.cpp(42,5): error C2065: 'Ammo': undeclared identifier
+C:\Proj\Source\MyGame\Weapon.cpp(57): error C2027: use of undefined type 'UInventoryComponent'
+C:\Proj\Source\MyGame\Weapon.h(18): note: see declaration of 'UInventoryComponent'
+[3/6] Compile [x64] Player.cpp
+C:\Proj\Source\MyGame\Player.cpp(12): warning C4996: 'GetWorldTimerManager': deprecated
+[4/6] Compile [x64] Door.cpp
+[5/6] Link [x64] UnrealEditor-MyGame.dll
+Door.cpp.obj : error LNK2019: unresolved external symbol "public: void __cdecl ADoor::Open(void)" referenced in function main
+C:\Proj\Binaries\Win64\UnrealEditor-MyGame.dll : fatal error LNK1120: 1 unresolved externals
+Total execution time: 48.12 seconds
+Result: Failed (OtherCompilationError)
