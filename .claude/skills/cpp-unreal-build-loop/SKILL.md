@@ -26,6 +26,7 @@ description: Compile-fix loop for C++ and Unreal Engine. Use when building the p
 | `LNK2019` / `LNK2001` unresolved external | Missing module dependency, missing `<MODULE>_API`, or declared but not defined |
 | UHT: error before compile starts | `*.generated.h` must be the last include; check `UCLASS` / `UPROPERTY` syntax |
 | Unity build only failures | A file relies on another file's include; add it explicitly |
+| Crash on a stale or collected object | Pointer member missing `UPROPERTY()`; delegate still bound after destruction |
 
 ## Rules
 
